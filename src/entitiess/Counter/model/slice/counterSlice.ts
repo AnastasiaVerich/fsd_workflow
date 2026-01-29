@@ -15,7 +15,10 @@ export const counterSlice = createSlice({
             state.value += 1;
         },
         decrement: (state) => {
-            state.value -= 1; 
+            state.value -= 1;
+        },
+        reset: (state) => {
+            state.value = 0;
         },
     },
 });

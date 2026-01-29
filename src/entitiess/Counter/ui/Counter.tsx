@@ -6,13 +6,16 @@ import { HStack } from '../../../shared/ui/Stack/HStack/HStack.tsx';
 
 export const Counter = () => {
     const counter = useCountryValue();
-    const { increment, decrement } = useCounterActions();
+    const { increment, decrement, reset } = useCounterActions();
 
     const handleIncrement = ()=>{
         increment();
     };
     const handleDecrement = ()=>{
         decrement();
+    };
+    const handleReset = ()=>{
+        reset();
     };
 
     return (
@@ -21,8 +24,8 @@ export const Counter = () => {
             <HStack gap={'4'}>
                 <Button onClick={handleIncrement}>+</Button>
                 <Button onClick={handleDecrement}>-</Button>
-
             </HStack>
+            <Button onClick={handleReset}>reset</Button>
         </VStack>
     );
 

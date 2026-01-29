@@ -6,6 +6,7 @@ export function classNames(
     // доп классы, которые обычно передаются в компоненту через props
     additional: Array<string | undefined> = [],
 ) {
+
     return [
         cls,
         ...Object.keys(mods)
